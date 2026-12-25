@@ -12,5 +12,6 @@
 |---|---|---|
 | agent-workspace | https://github.com/wsxf/agent-workspace | 本 workspace 仓库 |
 | civil-ontology-plugin-dsh | https://github.com/liuranfeng/civil-ontology-plugin-dsh | 上游 DSH 插件，已改造为 `experts/civil-ontology/` |
+| LawTaskBench-CN | https://github.com/wsxf/LawTaskBench-CN | wsxf 账号下的 fork（liuranfeng/LawTaskBench-CN），中文法律实务评测基准 |
 
 新增仓库后在 `.repo-list` 登记，并补充 `repos/<name>/overview.md` 等说明。
