@@ -53,4 +53,6 @@ git push -u origin main
 ## 已知仓库状态
 
 - `wsxf/agent-workspace`：公开仓库，已存在。
-- `wsxf/civil-ontology-plugin-dsh`：GitHub 公开 API 返回 404（可能未创建或为私有），无法确认 fork。
+- `wsxf/civil-ontology-plugin-dsh`：公开 API 404，上游 `forks_count=0`，`wsxf` 公开仓库中查无此插件（可能未创建或未公开）。
+- `wsxf/LawTaskBench-CN`：`wsxf` 账号下唯一可见 fork（fork 自 `liuranfeng/LawTaskBench-CN`，中文法律实务任务基准），不是本插件。
+- 待使用者确认是否新建 `wsxf/civil-ontology-workbuddy` 存放适配后的独立仓库（本地已备好 bundle）。
