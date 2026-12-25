@@ -26,7 +26,8 @@
 - 本地提交：
   - `5415fae` — `feat: initialize WorkBuddy agent workspace with civil-ontology expert`（77 文件，12,726 行）。
   - `1a9c270` — `docs: register repos, document GitHub push steps, record install verification`。
-  - 本次收尾提交补全 repo 路径与 fork 核查记录。
+  - `75c07ca` — `docs: point upstream source to repos/.source, record fork check and standalone repo prep`。
+  - `4a7f9bb` — `docs: register LawTaskBench-CN fork in repo registry`。
 - 远端：`origin` = `https://github.com/wsxf/agent-workspace.git`；本地 `main` 领先 `origin/main`（`13830a7`）。
 - 推送阻塞：`git push -u origin main` 报 `fatal: could not read Username for 'https://github.com': Device not configured`。
   - 已排查：`~/.git-credentials` 仅有 `icode.baidu.com` 与 `cnb.cool`；osxkeychain 无 github 条目；无 `~/.netrc`、无 `gh`、环境变量无 token；`~/.ssh/id_rsa` 存在但 `ssh -T git@github.com` 返回 `Permission denied (publickey)`，且 ssh-agent 无身份。
