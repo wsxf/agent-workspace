@@ -17,7 +17,21 @@
 - 上游 `civil-ontology-plugin-dsh` 自带 `node --test`：73 项全部通过（用于确认移植数据与规则一致）。
 - 手工冒烟：`word` 产出 Microsoft Word 2007+ docx（约 11 KB）；`revise` 产出带修订 docx（约 8.5 KB）。
 
+## 提交与推送
+
+- 本地提交：`5415fae` — `feat: initialize WorkBuddy agent workspace with civil-ontology expert`（77 文件，12,726 行）。
+- 远端：`origin` = `https://github.com/wsxf/agent-workspace.git`；本地 `main` 领先 `origin/main`（`13830a7`）。
+- 推送阻塞：`git push -u origin main` 报 `fatal: could not read Username for 'https://github.com': Device not configured`。
+  - 已排查：`~/.git-credentials` 仅有 `icode.baidu.com` 与 `cnb.cool`；osxkeychain 无 github 条目；无 `~/.netrc`、无 `gh`、无 SSH 私钥、环境变量无 token。
+  - 需使用者配置 PAT 或 SSH 后执行：`git -C /Users/shenjunyu/Desktop/workbuddy-work push -u origin main`（详见 `docs/environment/accounts-and-links.md`）。
+- 独立仓库准备：`dist/civil-ontology-standalone.bundle` 由 `git subtree split --prefix=experts/civil-ontology` 生成，可 `git clone` 后推送到新建仓库（如 `wsxf/civil-ontology-workbuddy`）。
+
+## 本机入口
+
+- `bash install.sh --no-runtime` 实测通过：创建 `.agents`、`.claude`、`.codex` 并建立 `agents` / `skills` 软链，`.comate/` 同样已链接。
+- `repos/.repo-list` 与 `repos/*/overview.md` 已登记 `agent-workspace` 与 `civil-ontology-plugin-dsh`。
+
 ## 待确认
 
-- `wsxf/civil-ontology-plugin-dsh` fork 未在 GitHub 查到（API 404，可能未创建或为私有），暂以 `experts/civil-ontology/` 作为改造产物目录。
+- `wsxf/civil-ontology-plugin-dsh` fork 未在 GitHub 查到（API 404，可能未创建或为私有），暂以 `experts/civil-ontology/` 作为改造产物目录，并预备了可独立推送的 bundle。
 - 本机无 GitHub 推送凭据（`git credential fill` 失败），工作区提交仅落在本地；推送与新建远端仓库需使用者执行。
