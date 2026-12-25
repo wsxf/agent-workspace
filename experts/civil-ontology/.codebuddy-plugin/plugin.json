@@ -1,0 +1,44 @@
+{
+  "name": "civil-ontology",
+  "version": "1.0.0",
+  "description": "Civil legal ontology expert for contract review, legal consultation, and case research",
+  "author": {
+    "name": "wsxf",
+    "email": "wsxf@users.noreply.github.com"
+  },
+  "agents": ["./agents/civil-ontology.md"],
+  "skills": ["./skills/civil-review", "./skills/word-review"],
+  "expertType": "agent",
+  "agentName": "civil-ontology",
+  "displayName": {
+    "en": "Civil Legal Ontology",
+    "zh": "民事法律关系本体"
+  },
+  "profession": {
+    "en": "Civil Legal Ontology Expert",
+    "zh": "民事法律关系本体专家"
+  },
+  "displayDescription": {
+    "en": "Handles contract review, legal consultation, and case research with a civil legal ontology, delivering traceable opinions and signing advice.",
+    "zh": "基于民事法律关系本体办理合同审查、法律咨询与类案检索，输出可追溯的审查意见与签约建议"
+  },
+  "avatar": "avatars/civil-ontology.png",
+  "categoryId": "11-SecurityCompliance",
+  "defaultInitPrompt": {
+    "en": "Review this contract for me",
+    "zh": "帮我审查这份合同"
+  },
+  "plugin": "civil-ontology",
+  "tags": [
+    { "en": "Contract Review", "zh": "合同审查" },
+    { "en": "Legal Consultation", "zh": "法律咨询" },
+    { "en": "Case Research", "zh": "类案检索" }
+  ],
+  "quickPrompts": [
+    { "en": "Review this contract for me", "zh": "帮我审查这份合同" },
+    { "en": "Consult on a civil legal dispute", "zh": "咨询一个民事法律纠纷" },
+    { "en": "Find similar court cases", "zh": "检索相关类案裁判" }
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["civil-law", "ontology", "contract-review", "legal-consultation"]
+}
