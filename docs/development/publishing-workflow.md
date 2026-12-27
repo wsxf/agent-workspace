@@ -31,6 +31,14 @@ zip 结构规则：
 4. 补齐市场展示信息后提交审核，审核通过后发布上线。
 5. 版本更新：修改版本号 → 重新校验打包 → 上传新版本 → 重新审核。
 
+上传入口怎么选：
+
+- zip 根目录含 `SKILL.md` → 技能（技能市场【添加技能】）。
+- zip 根目录含 `.codebuddy-plugin/plugin.json` → 专家 / 专家团（专家市场【我的专家】）。
+- 专家包内的 `skills/` 随专家一起上传，不单独传。
+- 收费：发布时可选免费或付费（一次性买断 / 按月订阅，目前仅技能与专家支持）；详见 [收入变现（收费）](../product-spec/workbuddy-monetization.md)。
+- 具体示例见 [civil-ontology 使用手册](../features/civil-ontology-manual.md)。
+
 ## Buddy 应用
 
 Buddy 应用在开放平台左侧导航按 5 个模块配置（创建应用 / 首页配置 / 市场配置 / 其他配置 / 预览调试），配置导出 JSON 可保存到 `buddy-apps/<name>/config.json` 版本管理。

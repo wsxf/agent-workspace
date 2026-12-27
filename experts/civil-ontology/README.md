@@ -2,6 +2,20 @@
 
 基于 [civil-ontology-plugin-dsh](https://github.com/liuranfeng/civil-ontology-plugin-dsh) 改造的 WorkBuddy 专家包，提供合同审查、法律咨询与类案检索能力。
 
+上传类型：**专家**（zip 根目录含 `.codebuddy-plugin/plugin.json`），不是技能包。
+
+## 使用
+
+在 WorkBuddy 专家市场召唤「民事法律关系本体」，或点击快捷提示：
+
+- 帮我审查这份合同
+- 咨询一个民事法律纠纷
+- 检索相关类案裁判
+
+合同审查按「合同情况 / 业务背景 / 请求权基础 / 审查结果与签署意见」四部分交付；支持上传合同 / 判决 / 材料后提问。Word 导出与带修订合同副本见 `skills/word-review/SKILL.md`。
+
+收费：在开放平台发布时可选免费或付费（一次性买断 / 按月订阅，需先开通收入变现）；完整说明见仓库 `docs/features/civil-ontology-manual.md`。
+
 ## 结构
 
 ```
