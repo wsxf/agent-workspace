@@ -21,21 +21,12 @@
 ## 凭据来源
 
 - WorkBuddy 开放平台账号由使用者登录；本机不保存平台密码或 Token。
-- GitHub 推送凭据由使用者本机 git credential 配置提供，不在仓库内保存。
+- GitHub 推送凭据由使用者本机配置；本 workspace 使用 SSH（`~/.ssh/id_rsa`，公钥已加入 GitHub 账号 `wsxf`），不在仓库内保存。
+- SSH 验证：`ssh -T git@github.com` → `Hi wsxf!`。
 
 ## 推送与新建仓库
 
-本机当前没有 github.com 凭据（`~/.git-credentials` 仅有 `icode.baidu.com`、`cnb.cool`），需要使用者先配置：
-
-```bash
-# 方式一：HTTPS + PAT（写入 store，注意勿提交）
-printf 'protocol=https\nhost=github.com\nusername=wsxf\npassword=<PAT>\n\n' | git credential approve
-
-# 方式二：SSH
-gh auth login   # 或手动配置 ~/.ssh 公钥到 GitHub
-```
-
-配置后推送 workspace：
+`origin` 使用 SSH 地址，推送命令：
 
 ```bash
 git -C /Users/shenjunyu/Desktop/workbuddy-work push -u origin main
@@ -46,13 +37,13 @@ git -C /Users/shenjunyu/Desktop/workbuddy-work push -u origin main
 ```bash
 git clone dist/civil-ontology-standalone.bundle civil-ontology-workbuddy
 cd civil-ontology-workbuddy
-git remote add origin https://github.com/wsxf/civil-ontology-workbuddy.git
+git remote add origin git@github.com:wsxf/civil-ontology-workbuddy.git
 git push -u origin main
 ```
 
 ## 已知仓库状态
 
-- `wsxf/agent-workspace`：公开仓库，已存在。
+- `wsxf/agent-workspace`：公开仓库，`main` 已推送。
 - `wsxf/civil-ontology-plugin-dsh`：公开 API 404，上游 `forks_count=0`，`wsxf` 公开仓库中查无此插件（可能未创建或未公开）。
 - `wsxf/LawTaskBench-CN`：`wsxf` 账号下唯一可见 fork（fork 自 `liuranfeng/LawTaskBench-CN`，中文法律实务任务基准），不是本插件。
-- 待使用者确认是否新建 `wsxf/civil-ontology-workbuddy` 存放适配后的独立仓库（本地已备好 bundle）。
+- `wsxf/civil-ontology-workbuddy`：尚不存在（404）；需在 GitHub 新建后推送本地 `dist/civil-ontology-workbuddy`。
