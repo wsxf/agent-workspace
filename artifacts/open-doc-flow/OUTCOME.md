@@ -54,4 +54,6 @@
 
 ## 仓库推送
 
-- 提交：本次 `origin/main` 推送（见 `git log -- tools/open-doc-flow artifacts/open-doc-flow`）。
+- 初始功能提交：`bc586a7f6208268842fd062c124ca8b52a11fab2`（`main`，65 files, 16968 insertions）
+- 远端：`git@github.com:wsxf/agent-workspace.git` `refs/heads/main` 已核对一致
+- 后续仅本文件提交哈希回填（见 `git log -- artifacts/open-doc-flow/OUTCOME.md`）
