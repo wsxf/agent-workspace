@@ -1,0 +1,12 @@
+#!/usr/bin/python3
+"""Developer launcher that runs OpenDocFlow from the source tree."""
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from opendocflow.cli import main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(main())
